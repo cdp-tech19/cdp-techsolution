@@ -1,0 +1,6 @@
+{
+  "name": "CDP TechSolution",
+  "description": "An elite corporate website for CDP TechSolution, featuring interactive workstations showcases, repair bookings, hotel IT ecosystem, automatic custom solutions quote calculators, and immersive WebGL 3D network nodes and device wireframes powered by Three.js.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
